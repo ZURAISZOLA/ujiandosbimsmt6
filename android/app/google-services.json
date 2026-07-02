@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "57797169282",
+    "project_id": "rahmadamar03",
+    "storage_bucket": "rahmadamar03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:57797169282:android:0526d1b0cc583c5354249b",
+        "android_client_info": {
+          "package_name": "com.example.dosbim03"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH5KyfLCBu07HSMXqsX5DcZrRzI2A4MoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
